@@ -1,0 +1,6 @@
+PyQt6>=6.6
+requests>=2.31
+
+# Optional analyzers (Sahsha detects them automatically):
+# ruff>=0.5
+# eslint is installed through npm
